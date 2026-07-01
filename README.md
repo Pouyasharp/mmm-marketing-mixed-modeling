@@ -30,7 +30,7 @@ The 19-sheet workbook is the canonical deliverable; this repo ships a fully
 
 | # | Technique | Where it lives | What it answers |
 |---|-----------|----------------|-----------------|
-| 1 | **NCA** (Non-linear Component Analysis) | Per-city sheets, "NCA" column | Which input variables have a *necessary* contribution to the outcome? Reports sign + magnitude. |
+| 1 | **NCA** (Necessary Condition Analysis) | Per-city sheets, "NCA" column | Which input variables have a *necessary* contribution to the outcome? Reports sign + magnitude. |
 | 2 | **PCA** (Principal Component Analysis) | Per-city sheets, PC1/PC2/PC3 | Reduces correlated demographic factors (income, education, retiree %, etc.) into orthogonal components with coefficients. |
 | 3 | **SARIMA** (Seasonal ARIMA) | Per-city sheets, "Log Likelihood / p-value / seasonal strength" block | What's the forecasted 90-day outlook? How strong is weekly seasonality? Which day is peak? |
 | 4 | **Hierarchical Bayesian** | Cross-city creative-test sheet | Across markets, which creative variant wins per income tier? Bayesian shrinkage pools information from low-data cells. |
